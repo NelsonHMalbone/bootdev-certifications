@@ -13,3 +13,19 @@ I'm continuously learning, building projects, and expanding my knowledge through
 
 ---
 
+## 👨‍💻 About My Learning Journey
+
+I'm developing my skills through hands-on learning and practical projects, with a long-term goal of pursuing a career in data analytics.
+
+My learning journey focuses on:
+
+- **Python** – Programming fundamentals and application development.
+- **SQL** – Database queries and data manipulation.
+- **Pandas** – Data analysis and data processing.
+- **Git & GitHub** – Version control and project management.
+- **Linux & Docker** – Development environments and tooling.
+
+I believe in learning by building, solving problems, and applying new concepts through real-world projects.
+
+---
+
