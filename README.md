@@ -29,3 +29,5 @@ I believe in learning by building, solving problems, and applying new concepts t
 
 ---
 
+| Course | Completion Date | Status|
+|---|---|---|
