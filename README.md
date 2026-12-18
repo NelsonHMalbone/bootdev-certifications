@@ -30,16 +30,16 @@ I believe in learning by building, solving problems, and applying new concepts t
 ---
 ## Completed Boot.dev Courses
 
-| Course | Completion Date | Status|
+| Course | Completion Date | Status |
 |---|---|---|
 | Learn Pandas | December 12, 2026 | Completed |
 | Learn HTTP Clients in Python | September 26, 2026 | Completed |
-| Learn SQL| September 4, 2026 | Completed |
+| Learn SQL | September 4, 2026 | Completed |
 | Learn Functional Programming in Python | August 9, 2026 | Completed |
-| Learn Object Oriented Programming in Python| July 1, 2026 | Completed |
+| Learn Object Oriented Programming in Python | July 1, 2026 | Completed |
 | Learn Git | June 22, 2026 | Completed |
-| Learn Linux| June 11, 2026 | Completed |
+| Learn Linux | June 11, 2026 | Completed |
 | Learn Python for Beginners | June 7, 2026 | Completed |
-| Learn Docker | N/a | WNP | 
+| Learn Docker | N/a | In Progress | 
 
 ---
