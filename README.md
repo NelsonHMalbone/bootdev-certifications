@@ -1,5 +1,7 @@
-# bootdev-certifications
+<h1 align="center">Boot.dev Learning & Certification Portfolio</h1>
+<p align="center">
 My Boot.dev learning journey, completed courses, certifications, and projects.
+</p>
 
 # Boot.dev Learning & Certification Portfolio
 
