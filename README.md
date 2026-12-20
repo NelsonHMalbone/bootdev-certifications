@@ -4,32 +4,39 @@
 My Boot.dev learning journey, completed courses, certifications, and projects.
 </p>
 
-
-### My Journey into Software Development & Data Analytics
-
-Welcome to my Boot.dev portfolio!
-
-This repository documents my learning journey through programming, software development, and data analytics. Here you'll find my completed courses, certifications, hands-on projects, and the technical skills I've developed along the way.
-
-I'm continuously learning, building projects, and expanding my knowledge through practical experience.
-
 ---
+<table align="center">
+  <tr>
+    <td>Courses Completed</td>
+    <td>Projects Completed</td>
+  </tr>
+  <tr>
+    <td>08</td>
+    <td>04</td>
+  </tr>
+</table>
 
-## 👨‍💻 About My Learning Journey
+<h3 align="center">Technologies & Tools</h3>
 
-I'm developing my skills through hands-on learning and practical projects, with a long-term goal of pursuing a career in data analytics.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white)
 
-My learning journey focuses on:
+<h3 align="center">Projects & Practical Experience</h3>
 
-- **Python** – Programming fundamentals and application development.
-- **SQL** – Database queries and data manipulation.
-- **Pandas** – Data analysis and data processing.
-- **Git & GitHub** – Version control and project management.
-- **Linux & Docker** – Development environments and tooling.
+<p><strong>Python</strong> — Programming fundamentals, functions, file handling, and application development.</p>
 
-I believe in learning by building, solving problems, and applying new concepts through real-world projects.
+<p><strong>SQL</strong> — CRUD operations, queries, and database management.</p>
 
----
+<p><strong>Pandas</strong> — Data cleaning, manipulation, aggregation, and analysis.</p>
+
+<p><strong>Docker</strong> — Container fundamentals and development environments.</p>
+
+<p><strong>Git/GitHub</strong> — Version control and project collaboration.</p>
+
 ## Completed Boot.dev Courses
 
 | Course | Completion Date | Status |
@@ -44,8 +51,6 @@ I believe in learning by building, solving problems, and applying new concepts t
 | Learn Python for Beginners | June 7, 2026 | Completed |
 | Learn Docker | N/a | In Progress | 
 
----
-
 ## Completed Boot.dev Projects
 | Project Name | Program Language | Date Completed | Git Url | Cert Url |
 |---|---|---|---|---|
@@ -53,3 +58,6 @@ I believe in learning by building, solving problems, and applying new concepts t
 | AI Agent in Python | Python | September 18, 2026 | [View Project](https://github.com/NelsonHMalbone/bootdev_build_ai_agent) | [View Certificate](https://www.boot.dev/certificates/51ae052a-7ab5-4b9b-8707-b125718af560) |
 | Asteroids using Python and Pygame | Python | July 13, 2026 | [View Project](https://github.com/NelsonHMalbone/bootdev_build_austroids) | [View Certificate](https://www.boot.dev/certificates/84f2dd01-3f48-4b26-be05-250883c4a409) |
 | BookBot in Python | Python | June 14, 2026 | N/A | [View Certificate](https://www.boot.dev/certificates/9b2cfc5d-4c58-4946-849f-6953b05dddc8) |
+
+---
+
