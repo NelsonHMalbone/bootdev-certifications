@@ -47,7 +47,7 @@ I believe in learning by building, solving problems, and applying new concepts t
 ## Completed Boot.dev Projects
 | Project Name | Program Language | Date Completed | Git Url | Cert Url |
 |---|---|---|---|---|
-| Web Scraper in Python | Python | October 3, 2026 | https://github.com/NelsonHMalbone/build_a_web_scraper | https://www.boot.dev/certificates/f781b651-6b50-47b9-8cd7-2e13e01be542 |
-| AI Agent in Python | Python | September 18, 2026 | https://github.com/NelsonHMalbone/bootdev_build_ai_agent | https://www.boot.dev/certificates/51ae052a-7ab5-4b9b-8707-b125718af560 |
-| Asteroids using Python and Pygame | Python | July 13, 2026 | https://github.com/NelsonHMalbone/bootdev_build_austroids | https://www.boot.dev/certificates/84f2dd01-3f48-4b26-be05-250883c4a409 |
+| Web Scraper in Python | Python | October 3, 2026 | [View Project][https://github.com/NelsonHMalbone/build_a_web_scraper] | https://www.boot.dev/certificates/f781b651-6b50-47b9-8cd7-2e13e01be542 |
+| AI Agent in Python | Python | September 18, 2026 | [View Project][https://github.com/NelsonHMalbone/bootdev_build_ai_agent] | https://www.boot.dev/certificates/51ae052a-7ab5-4b9b-8707-b125718af560 |
+| Asteroids using Python and Pygame | Python | July 13, 2026 | [View Project][https://github.com/NelsonHMalbone/bootdev_build_austroids] | https://www.boot.dev/certificates/84f2dd01-3f48-4b26-be05-250883c4a409 |
 | BookBot in Python | Python | June 14, 2026 | N/A | https://www.boot.dev/certificates/9b2cfc5d-4c58-4946-849f-6953b05dddc8 |
