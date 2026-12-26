@@ -70,7 +70,7 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 
 <h2> Developer Environment </h2>
 <p>A overview of the process I took to set up my terminal</p>
-[Developer Environment & Workflow Setup](developer-environment-setup.md)
+- [Developer Environment & Workflow Setup](developer-environment-setup.md)
 
 
 
