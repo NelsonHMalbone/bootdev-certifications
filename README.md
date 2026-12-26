@@ -39,8 +39,8 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 
 ## Completed Boot.dev Courses
 
-| Course | Completion Date | Status | Cert Url
-|---|---|---|
+| Course | Completion Date | Status | Cert Url |
+|---|---|---|---|
 | Learn Pandas | December 12, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/ec6d0bef-cc1d-4cf0-89b6-c872ac4dd9f6) |
 | Learn HTTP Clients in Python | September 26, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/4a4aeaaf-95c5-4a1a-8f26-50caf56384b9) |
 | Learn SQL | September 4, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/90001e08-3c17-4f2c-98ac-266df5c291a9) |
