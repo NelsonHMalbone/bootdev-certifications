@@ -66,7 +66,7 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 <h2>Sales Data Analyzer</h2>
 <p>A Python project analyzing sales data using Pandas and Matplotlib.</p>
 
-- [Sales Data annlyzer](projects/sales-data-analyzer.md)
+- [Sales Data analyzer](projects/sales-data-analyzer.md)
 
 <h3 align="center">Developer Environment & Technical Skills</h3>
 
