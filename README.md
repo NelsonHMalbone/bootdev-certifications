@@ -39,17 +39,17 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 
 ## Completed Boot.dev Courses
 
-| Course | Completion Date | Status |
+| Course | Completion Date | Status | Cert Url
 |---|---|---|
-| Learn Pandas | December 12, 2026 | Completed |
-| Learn HTTP Clients in Python | September 26, 2026 | Completed |
-| Learn SQL | September 4, 2026 | Completed |
-| Learn Functional Programming in Python | August 9, 2026 | Completed |
-| Learn Object Oriented Programming in Python | July 1, 2026 | Completed |
-| Learn Git | June 22, 2026 | Completed |
-| Learn Linux | June 11, 2026 | Completed |
-| Learn Python for Beginners | June 7, 2026 | Completed |
-| Learn Docker | N/a | In Progress | 
+| Learn Pandas | December 12, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/ec6d0bef-cc1d-4cf0-89b6-c872ac4dd9f6) |
+| Learn HTTP Clients in Python | September 26, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/4a4aeaaf-95c5-4a1a-8f26-50caf56384b9) |
+| Learn SQL | September 4, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/90001e08-3c17-4f2c-98ac-266df5c291a9) |
+| Learn Functional Programming in Python | August 9, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/362bd024-1f9b-4a28-80b6-bf93170c9099) |
+| Learn Object Oriented Programming in Python | July 1, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/39118d63-8241-4a23-8fc6-5178d6887b8e) |
+| Learn Git | June 22, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/451b29fb-4e91-4950-a151-35f17a0d332d) |
+| Learn Linux | June 11, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/93f1e210-b803-478e-a2b4-e078d03aca40) |
+| Learn Python for Beginners | June 7, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/7695bcbf-bf06-46f1-86ed-53559bb91e4a) |
+| Learn Docker | N/a | In Progress | [View Certificate]() |
 
 ## Completed Boot.dev Projects
 | Project Name | Program Language | Date Completed | Git Url | Cert Url |
