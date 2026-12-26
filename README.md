@@ -66,12 +66,14 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 <h2>Sales Data Analyzer</h2>
 <p>A Python project analyzing sales data using Pandas and Matplotlib.</p>
 
+- [Sales Data annlyzer](projects/developer-environment-setup.md)
+
 <h3 align="center">Developer Environment & Technical Skills</h3>
 
 <h2> Developer Environment </h2>
 <p>A overview of the process I took to set up my terminal</p>
 
-- [Developer Environment & Workflow Setup]|(projects/developer-environment-setup.md)
+- [Developer Environment & Workflow Setup](projects/developer-environment-setup.md)
 
 
 
