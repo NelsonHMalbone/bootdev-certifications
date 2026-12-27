@@ -11,7 +11,7 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
     <td>Projects Completed</td>
   </tr>
   <tr>
-    <td>08</td>
+    <td>09</td>
     <td>04</td>
   </tr>
 </table>
