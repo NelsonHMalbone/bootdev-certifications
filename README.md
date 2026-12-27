@@ -49,7 +49,7 @@ My Boot.dev learning journey, completed courses, certifications, and projects.
 | Learn Git | June 22, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/451b29fb-4e91-4950-a151-35f17a0d332d) |
 | Learn Linux | June 11, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/93f1e210-b803-478e-a2b4-e078d03aca40) |
 | Learn Python for Beginners | June 7, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/7695bcbf-bf06-46f1-86ed-53559bb91e4a) |
-| Learn Docker | N/a | In Progress | [View Certificate]() |
+| Learn Docker | December 26, 2026 | Completed | [View Certificate](https://www.boot.dev/certificates/75d8cec0-79ea-48d3-9c11-0cfa97254203) |
 
 ## Completed Boot.dev Projects
 | Project Name | Program Language | Date Completed | Git Url | Cert Url |
